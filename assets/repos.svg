@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="OriginWork 系列七个仓库">
+  <rect width="1200" height="560" rx="20" fill="#09090b"/>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <!-- main repo wide card -->
+    <rect x="40" y="36" width="1120" height="118" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".22"/>
+    <g transform="translate(72,62) scale(1.1)">
+      <rect x="2" y="2" width="60" height="60" rx="15.5" fill="#27272a"/>
+      <path d="M 16.4 23.2 A 17.8 17.8 0 0 1 42.4 17.6" fill="none" stroke="#fafafa" stroke-width="4.4" stroke-linecap="round"/>
+      <path d="M 47.6 40.8 A 17.8 17.8 0 0 1 21.6 46.4" fill="none" stroke="#d4d4d8" stroke-width="4.4" stroke-linecap="round"/>
+      <circle cx="32" cy="32" r="5.4" fill="#fafafa"/>
+    </g>
+    <text x="168" y="92" font-size="30" font-weight="800" fill="#fafafa">OriginWork</text>
+    <text x="168" y="124" font-size="16" fill="#a1a1aa">源点督办主平台 · 督办闭环 · AI 工作台 · 三员分立</text>
+    <text x="1128" y="92" text-anchor="end" font-size="14" fill="#71717a" font-family="monospace">:18080</text>
+    <!-- 6 cards -->
+    <g>
+      <rect x="40" y="178" width="362" height="158" rx="16" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="68" y="228" font-size="23" font-weight="700" fill="#fafafa">GravityEngine</text>
+      <text x="68" y="258" font-size="15" fill="#a1a1aa">引力引擎 · 智能体内核</text>
+      <text x="68" y="286" font-size="14" fill="#71717a">ReAct · MCP · Skill · 人机审批</text>
+      <text x="68" y="316" font-size="13" fill="#52525b" font-family="monospace">Go · :18082</text>
+
+      <rect x="419" y="178" width="362" height="158" rx="16" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="447" y="228" font-size="23" font-weight="700" fill="#fafafa">OriginShield</text>
+      <text x="447" y="258" font-size="15" fill="#a1a1aa">源点智盾 · 安全治理网关</text>
+      <text x="447" y="286" font-size="14" fill="#71717a">DLP 防泄密 · 国密 · 审计链</text>
+      <text x="447" y="316" font-size="13" fill="#52525b" font-family="monospace">Go · :18081</text>
+
+      <rect x="798" y="178" width="362" height="158" rx="16" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="826" y="228" font-size="23" font-weight="700" fill="#fafafa">OriginBox</text>
+      <text x="826" y="258" font-size="15" fill="#a1a1aa">源点智舱 · 安全隔离沙箱</text>
+      <text x="826" y="286" font-size="14" fill="#71717a">多驱动隔离 · 配额 · 产物预览</text>
+      <text x="826" y="316" font-size="13" fill="#52525b" font-family="monospace">Go · :18083</text>
+
+      <rect x="40" y="353" width="362" height="158" rx="16" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="68" y="403" font-size="23" font-weight="700" fill="#fafafa">OriginWork-Admin</text>
+      <text x="68" y="433" font-size="15" fill="#a1a1aa">独立管理后台</text>
+      <text x="68" y="461" font-size="14" fill="#71717a">组织 · 成员 · 资产与策略管理</text>
+      <text x="68" y="491" font-size="13" fill="#52525b" font-family="monospace">TypeScript · :18084</text>
+
+      <rect x="419" y="353" width="362" height="158" rx="16" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="447" y="403" font-size="23" font-weight="700" fill="#fafafa">OriginWork-Desktop</text>
+      <text x="447" y="433" font-size="15" fill="#a1a1aa">信创跨平台桌面端</text>
+      <text x="447" y="461" font-size="14" fill="#71717a">麒麟 / UOS / Windows / macOS</text>
+      <text x="447" y="491" font-size="13" fill="#52525b" font-family="monospace">Tauri 2 · Rust</text>
+
+      <rect x="798" y="353" width="362" height="158" rx="16" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".12"/>
+      <text x="826" y="403" font-size="23" font-weight="700" fill="#fafafa">OriginWork-Plugins</text>
+      <text x="826" y="433" font-size="15" fill="#a1a1aa">政企技能资产库</text>
+      <text x="826" y="461" font-size="14" fill="#71717a">督办 · 公文 · 纪要 · 招投标</text>
+      <text x="826" y="491" font-size="13" fill="#52525b" font-family="monospace">Go · 离线签名构建</text>
+    </g>
+  </g>
+</svg>
