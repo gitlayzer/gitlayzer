@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="gitlayzer — 全栈开发工程师，杭州源点引力科技有限公司 CEO">
+  <rect width="1200" height="190" rx="20" fill="#09090b"/>
+  <g text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <line x1="520" y1="34" x2="680" y2="34" stroke="#ffffff" stroke-opacity=".18"/>
+    <text x="600" y="82" font-size="30" font-weight="700" letter-spacing="1" fill="#fafafa">gitlayzer</text>
+    <text x="600" y="116" font-size="16" letter-spacing="3" fill="#a1a1aa">全栈开发工程师 · 杭州源点引力科技有限公司 CEO</text>
+    <text x="600" y="152" font-size="15" letter-spacing="1" fill="#71717a">gduxintian@gmail.com　·　Hangzhou, China</text>
+  </g>
+</svg>
