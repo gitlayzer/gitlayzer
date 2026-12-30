@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="OriginWork 源点督办">
+  <defs>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#a1a1aa"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#ffffff" fill-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="440" rx="24" fill="#09090b"/>
+  <rect width="1200" height="440" rx="24" fill="url(#dots)"/>
+  <ellipse cx="600" cy="120" rx="560" ry="300" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+  <!-- logo mark -->
+  <g transform="translate(552,52) scale(1.5)">
+    <rect x="2" y="2" width="60" height="60" rx="15.5" fill="#18181b"/>
+    <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.75" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="1.5"/>
+    <circle cx="32" cy="32" r="14" fill="#ffffff" fill-opacity=".05"/>
+    <path d="M 16.4 23.2 A 17.8 17.8 0 0 1 42.4 17.6" fill="none" stroke="#fafafa" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 47.6 40.8 A 17.8 17.8 0 0 1 21.6 46.4" fill="none" stroke="#d4d4d8" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 22.8 39.8 A 12 12 0 0 1 22.0 25.4" fill="none" stroke="#a1a1aa" stroke-opacity=".72" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 41.2 24.2 A 12 12 0 0 1 42.0 38.6" fill="none" stroke="#a1a1aa" stroke-opacity=".72" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="5.4" fill="#fafafa"/>
+    <circle cx="47.2" cy="21.6" r="2.8" fill="#ffffff"/>
+  </g>
+  <g text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="600" y="238" font-size="84" font-weight="800" letter-spacing="-1" fill="url(#fade)">OriginWork</text>
+    <text x="600" y="292" font-size="30" font-weight="600" letter-spacing="14" fill="#e4e4e7">源 点 督 办</text>
+    <text x="600" y="342" font-size="19" fill="#a1a1aa">政企自主可控的智能督办与 AI 协同工作台</text>
+    <g font-size="14" fill="#d4d4d8">
+      <rect x="352" y="366" width="110" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="407" y="386">私有化部署</text>
+      <rect x="476" y="366" width="110" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="531" y="386">信创离线</text>
+      <rect x="600" y="366" width="110" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="655" y="386">三员分立</text>
+      <rect x="724" y="366" width="124" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="786" y="386">人机审批</text>
+    </g>
+  </g>
+</svg>
